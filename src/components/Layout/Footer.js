@@ -51,7 +51,7 @@ const Footer = () => {
           fontSize: "0.95rem",
         }}
       >
-        All Rights Reserved &copy; K.Seotsanyana
+        All Rights Reserved &copy; K.Seotsanyana  calvin 
       </Typography>
     </Box>
   );
